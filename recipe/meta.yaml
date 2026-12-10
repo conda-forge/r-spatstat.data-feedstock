@@ -3,7 +3,7 @@
 
 package:
   name: r-spatstat.data
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e57b48fecad1ec72508f1485eee2c80de2de83ea72af29b2e98ef3bcf8f3246f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
